@@ -1,0 +1,263 @@
+.settings-container {
+  padding: 30px;
+  background-color: #f5f1ed;
+  width: calc(100% - 200px);
+  margin-left: 200px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  margin-top: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.settings-title {
+  font-family: labrada;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2d3436;
+  margin: 0 0 8px 0;
+}
+
+.settings-subtitle {
+  font-family: labrada;
+  font-size: 14px;
+  color: #95938e;
+  margin: 0;
+}
+
+.settings-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-family: labrada;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8a8a8a;
+  margin: 0 0 12px 0;
+}
+
+.settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.settings-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.item-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.item-left svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+.item-label {
+  font-size: 14px;
+  font-weight: 500;
+  font-family: labrada;
+  color: #2d3436;
+  margin: 0;
+}
+
+.item-description {
+  font-size: 12px;
+  font-family: labrada;
+  color: #95938e;
+  margin: 4px 0 0 0;
+}
+
+.action-btn {
+  background-color: #1C3F3A;
+  color: #ffffff;
+  border: 2px solid #1C3F3A;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: labrada;
+}
+
+.action-btn:hover {
+  background-color: #15302b;
+  border-color: #15302b;
+}
+
+.history-btn,
+.change-btn {
+  background-color: transparent;
+  color: #2d3436;
+  border: 2px solid #1C3F3A;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: labrada;
+}
+
+.history-btn:hover,
+.change-btn:hover {
+  background-color: #1C3F3A;
+  color: #ffffff;
+  border-color: #1C3F3A;
+}
+
+.edit-btn {
+  background-color: transparent;
+  color: #2d3436;
+  border: 2px solid #1C3F3A;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+  font-family: labrada;
+}
+
+.edit-btn:hover {
+  background-color: #1C3F3A;
+  color: #ffffff;
+  border-color: #1C3F3A;
+}
+
+.edit-btn:hover svg {
+  color: #ffffff;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #d4cfc9;
+  transition: all 0.3s ease;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: '';
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #1C3F3A;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+.logout-section {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e8d5c4;
+  flex-shrink: 0;
+}
+
+.logout-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: transparent;
+  border: none;
+  color: #1C3F3A;
+  padding: 12px 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: flex-end;
+  font-family: labrada;
+}
+
+.logout-link:hover {
+  color: #15302b;
+}
+
+.logout-link svg {
+  color: #1C3F3A;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 768px) {
+  .settings-container {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding: 20px 15px !important;
+    margin-top: 60px !important;
+    height: calc(100vh - 60px) !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 480px) {
+  .settings-container {
+    padding: 15px 12px !important;
+  }
+  
+  .settings-title {
+    font-size: 20px !important;
+  }
+  
+  .settings-subtitle {
+    font-size: 14px !important;
+  }
+  
+  .settings-item {
+    padding: 12px !important;
+  }
+}

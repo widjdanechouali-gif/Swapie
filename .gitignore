@@ -1,0 +1,4 @@
+node_modules/*
+NavBar.*
+SideBar.*
+package-lock.json
